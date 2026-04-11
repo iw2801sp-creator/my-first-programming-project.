@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Al Dente </title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Al Dente</a>
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+            <label for="nav-toggle" class="nav-toggle-label">
+                <span></span>
+            </label>
+            <nav class="navbar">
+                <a href="index.html">Home</a>
+                <div class="dropdown">
+                    <button class="dropbtn">Menu</button>
+                    <div class="dropdown-content">
+                        <a href="#pasta">Primi Piatti</a>
+                        <a href="#wine-section">Bevande alcoliche</a>
+                        <a href="#desserts">Dolci Gourmet</a>
+                    </div>
+                </div>
+                <a href="about.html">About Us</a>
+                <a href="cart.html">Cart</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+    <div class="container_section-padding">
+        <h1 class="text-center">Our Menu</h1>
+
+        <h2 id="pasta" class="text-center section-title">Primi Piatti</h2>
+        <div class="product-grid">
+            <article class="product-card">
+                <img src="assets/images/spaghetti-bolognese.jpg" alt="Spaghetti Bolognese">
+                <div class="card">
+                    <h3>Spaghetti Bolognese</h3>
+                    <p>Rich tomato sauce with minced beef, onions, and herbs for a classic, hearty taste.</p>
+                    <div class="product-footer">
+                        <span class="price">24.00€</span>
+                    </div>
+                    <div class="quantity">
+                        <label>Qty</label>
+                        <input type="number" class="qty" value="1" min="1" max="100">
+                    </div>
+                    <label class="cart-btn">
+                        <input type="checkbox">
+                        <span class="add">Add to Cart</span>
+                        <span class="added">Added!</span>
+                    </label>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img src="assets/images/cacioepepe.jpg" alt="Cacio e Pepe">
+                <div class="card">
+                    <h3>Cacio e Pepe</h3>
+                    <p>Creamy pecorino cheese melted with fresh black pepper for pure, simple indulgence.</p>
+                    <div class="product-footer">
+                        <span class="price">22.00€</span>
+                    </div>
+                    <div class="quantity">
+                        <label>Qty</label>
+                        <input type="number" class="qty" value="1" min="1" max="100">
+                    </div>
+                    <label class="cart-btn">
+                        <input type="checkbox">
+                        <span class="add">Add to Cart</span>
+                        <span class="added">Added!</span>
+                    </label>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img src="assets/images/penne arrabiata.jpg" alt="Penne Arrabiata">
+                <div class="card">
+                    <h3>Penne Arrabbiata</h3>
+                    <p>Spicy chili, garlic, and ripe tomatoes create a bold, fiery pasta experience.</p>
+                    <div class="product-footer">
+                        <span class="price">21.00€</span>
+                    </div>
+                    <div class="quantity">
+                        <label>Qty</label>
+                        <input type="number" class="qty" value="1" min="1" max="100">
+                    </div>
+                    <label class="cart-btn">
+                        <input type="checkbox">
+                        <span class="add">Add to Cart</span>
+                        <span class="added">Added!</span>
+                    </label>
+                </div>
+            </article>
+            <article class="product-card">
+                <img src="assets/images/carbonara.jpg" alt="Spaghetti Carbonara">
+                <div class="card">
+                    <h3>Spaghetti Carbonara</h3>
+                    <p>Crispy pancetta, creamy egg sauce, and aged pecorino blend into a rich, velvety pasta that
+                        melts in every bite.</p>
+                    <div class="product-footer">
+                        <span class="price">26.00€</span>
+                    </div>
+                    <div class="quantity">
+                        <label>Qty</label>
+                        <input type="number" class="qty" value="1" min="1" max="100">
+                    </div>
+                    <label class="cart-btn">
+                        <input type="checkbox">
+                        <span class="add">Add to Cart</span>
+                        <span class="added">Added!</span>
+                    </label>
+                </div>
+            </article>
+            <article class="product-card">
+                <img src="assets/images/spaghettioctopus.jpg" alt="Spaghetti Octopus">
+                <div class="card">
+                    <h3>Spaghetti Octopus</h3>
+                    <p>Tender octopus folded into short pasta, wrapped in a gentle taste of the sea.</p>
+                    <div class="product-footer">
+                        <span class="price">28.00€</span>
+                    </div>
+                    <div class="quantity">
+                        <label>Qty</label>
+                        <input type="number" class="qty" value="1" min="1" max="100">
+                    </div>
+                    <label class="cart-btn">
+                        <input type="checkbox">
+                        <span class="add">Add to Cart</span>
+                        <span class="added">Added!</span>
+                    </label>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img src="assets/images/chickenalfredopasta.jpg" alt="Chicken Alfredo Pasta">
+                <div class="card">
+                    <h3>Chicken Alfredo Pasta</h3>
+                    <p>Tender chicken tossed in creamy parmesan sauce with butter and garlic for a rich, comforting
+                        pasta.</p>
+                    <div class="product-footer">
+                        <span class="price">22.00€</span>
+                    </div>
+                    <div class="quantity">
+                        <label>Qty</label>
+                        <input type="number" class="qty" value="1" min="1" max="100">
+                    </div>
+                    <label class="cart-btn">
+                        <input type="checkbox">
+                        <span class="add">Add to Cart</span>
+                        <span class="added">Added!</span>
+                    </label>
+                </div>
+            </article>
+            <article class="product-card">
+                <img src="assets/images/tortellini.jpg" alt="Tortellini">
+                <div class="card">
+                    <h3>Tortellini</h3>
+                    <p>Soft, cheese-filled tortellini tossed in a creamy parmesan sauce with butter and herbs for a
+                        warm, comforting bite.</p>
+                    <div class="product-footer">
+                        <span class="price">24.00€</span>
+                    </div>
+                    <div class="quantity">
+                        <label>Qty</label>
+                        <input type="number" class="qty" value="1" min="1" max="100">
+                    </div>
+                    <label class="cart-btn">
+                        <input type="checkbox">
+                        <span class="add">Add to Cart</span>
+                        <span class="added">Added!</span>
+                    </label>
+                </div>
+            </article>
+            <article class="product-card">
+                <img src="assets/images/spaghettipesto.jpg" alt="Spaghetti Pesto">
+                <div class="card">
+                    <h3>Spaghetti Pesto</h3>
+                    <p>Fresh basil, pine nuts, garlic, and parmesan blended into a vibrant, aromatic green sauce.
+                    </p>
+                    <div class="product-footer">
+                        <span class="price">23.00€</span>
+                    </div>
+                    <div class="quantity">
+                        <label>Qty</label>
+                        <input type="number" class="qty" value="1" min="1" max="100">
+                    </div>
+                    <label class="cart-btn">
+                        <input type="checkbox">
+                        <span class="add">Add to Cart</span>
+                        <span class="added">Added!</span>
+                    </label>
+                </div>
+            </article>
+            <article class="product-card">
+                <img src="assets/images/spaghetti2.jpg" alt="Spaghetti ai Cozze Fresche">
+                <div class="card">
+                    <h3>Spaghetti ai Cozze Fresche </h3>
+                    <p>Fresh mussels cooked with garlic, white wine, and parsley for a bright Mediterranean pasta.
+                    </p>
+                    <div class="product-footer">
+                        <span class="price">27.00€</span>
+                    </div>
+                    <div class="quantity">
+                        <label>Qty</label>
+                        <input type="number" class="qty" value="1" min="1" max="100">
+                    </div>
+                    <label class="cart-btn">
+                        <input type="checkbox">
+                        <span class="add">Add to Cart</span>
+                        <span class="added">Added!</span>
+                    </label>
+                </div>
+            </article>
+            <article class="product-card">
+                <img src="assets/images/pasta.jpg" alt="Ragù Casalingo">
+                <div class="card">
+                    <h3>Ragù Casalingo</h3>
+                    <p>Slow‑cooked minced beef with tomato, garlic, and herbs for a rich, homestyle Italian ragù.
+                    </p>
+                    <div class="product-footer">
+                        <span class="price">25.00€</span>
+                    </div>
+                    <div class="quantity">
+                        <label>Qty</label>
+                        <input type="number" class="qty" value="1" min="1" max="100">
+                    </div>
+                    <label class="cart-btn">
+                        <input type="checkbox">
+                        <span class="add">Add to Cart</span>
+                        <span class="added">Added!</span>
+                    </label>
+                </div>
+            </article>
+            <article class="product-card">
+                <img src="assets/images/pasta3.jpg" alt="- Pasta Fresca al Pomodoro, Basilico & Parmigiano">
+                <div class="card">
+                    <h3>Pasta Fresca al Pomodoro, Basilico & Parmigiano</h3>
+                    <p>Fresh pasta in a bright tomato sauce with basil and grated Parmigiano.</p>
+                    <div class="product-footer">
+                        <span class="price">22.00€</span>
+                    </div>
+                    <div class="quantity">
+                        <label>Qty</label>
+                        <input type="number" class="qty" value="1" min="1" max="100">
+                    </div>
+                    <label class="cart-btn">
+                        <input type="checkbox">
+                        <span class="add">Add to Cart</span>
+                        <span class="added">Added!</span>
+                    </label>
+                </div>
+            </article>
+            <article class="product-card">
+                <img src="assets/images/pastawithpawns.jpg" alt="Spaghetti al Gambero Rosso">
+                <div class="card">
+                    <h3>Spaghetti al Gambero Rosso</h3>
+                    <p>Juicy prawns sautéed with garlic, chili, and white wine for a bright southern‑Italian pasta.
+                    </p>
+                    <div class="product-footer">
+                        <span class="price">29.00€</span>
+                    </div>
+                    <div class="quantity">
+                        <label>Qty</label>
+                        <input type="number" class="qty" value="1" min="1" max="100">
+                    </div>
+                    <label class="cart-btn">
+                        <input type="checkbox">
+                        <span class="add">Add to Cart</span>
+                        <span class="added">Added!</span>
+                    </label>
+                </div>
+            </article>
+        </div>
+
+        <h2 id="wine-section" class="text-center section-title">Bevande alcoliche</h2>
+        <div class="product-grid">
+            <article id="white-wine" class="product-card">
+                <img src="assets/images/whitewine.avif" alt="Chilled White Wine">
+                <div class="card">
+                    <h3>Crisp White Wine</h3>
+                    <p>A light and refreshing white wine with floral notes and a clean finish, perfect for seafood.</p>
+                    <div class="product-footer">
+                        <span class="price">26.00€</span>
+                    </div>
+                    <div class="quantity">
+                        <label>Qty</label>
+                        <input type="number" class="qty" value="1" min="1" max="100">
+                    </div>
+                    <label class="cart-btn">
+                        <input type="checkbox">
+                        <span class="add">Add to Cart</span>
+                        <span class="added">Added!</span>
+                    </label>
+                </div>
+            </article>
+            <article id="red-wine" class="product-card">
+                <img src="assets/images/redwine.avif" alt="Elegant Red Wine">
+                <div class="card">
+                    <h3>Classic Red Wine</h3>
+                    <p>A full-bodied red wine with deep berry flavors and a velvety texture, ideal for hearty pasta
+                        dishes.</p>
+                    <div class="product-footer">
+                        <span class="price">32.00€</span>
+                    </div>
+                    <div class="quantity">
+                        <label>Qty</label>
+                        <input type="number" class="qty" value="1" min="1" max="100">
+                    </div>
+                    <label class="cart-btn">
+                        <input type="checkbox">
+                        <span class="add">Add to Cart</span>
+                        <span class="added">Added!</span>
+                    </label>
+                </div>
+            </article>
+            <article id="rose-wine" class="product-card">
+                <img src="assets/images/rose.avif" alt="Summer Rosé Wine">
+                <div class="card">
+                    <h3>Refreshing Rosé</h3>
+                    <p>A delicate and crisp rosé with hints of strawberry and summer fruits, perfect for easy sipping.
+                    </p>
+                    <div class="product-footer">
+                        <span class="price">24.00€</span>
+                    </div>
+                    <div class="quantity">
+                        <label>Qty</label>
+                        <input type="number" class="qty" value="1" min="1" max="100">
+                    </div>
+                    <label class="cart-btn">
+                        <input type="checkbox">
+                        <span class="add">Add to Cart</span>
+                        <span class="added">Added!</span>
+                    </label>
+                </div>
+            </article>
+            <article id="negroni" class="product-card">
+                <img src="assets/images/cocktail.avif" alt="Classic Negroni Cocktail">
+                <div class="card">
+                    <h3>Classic Negroni</h3>
+                    <p>A sophisticated blend of gin, vermouth, and bitters, garnished with a fresh orange twist.</p>
+                    <div class="product-footer">
+                        <span class="price">22.00€</span>
+                    </div>
+                    <div class="quantity">
+                        <label>Qty</label>
+                        <input type="number" class="qty" value="1" min="1" max="100">
+                    </div>
+                    <label class="cart-btn">
+                        <input type="checkbox">
+                        <span class="add">Add to Cart</span>
+                        <span class="added">Added!</span>
+                    </label>
+                </div>
+            </article>
+            <article id="aperol-spritz" class="product-card">
+                <img src="assets/images/coctail1.avif" alt="Aperol Spritz">
+                <div class="card">
+                    <h3>Aperol Spritz</h3>
+                    <p>Bright, bubbly, and bittersweet—the perfect Italian aperitivo for a sunny afternoon.</p>
+                    <div class="product-footer">
+                        <span class="price">20.00€</span>
+                    </div>
+                    <div class="quantity">
+                        <label>Qty</label>
+                        <input type="number" class="qty" value="1" min="1" max="100">
+                    </div>
+                    <label class="cart-btn">
+                        <input type="checkbox">
+                        <span class="add">Add to Cart</span>
+                        <span class="added">Added!</span>
+                    </label>
+                </div>
+            </article>
+            <article id="signature-cocktail" class="product-card">
+                <img src="assets/images/cocktail3.avif" alt="Artisan Signature Cocktail">
+                <div class="card">
+                    <h3>Signature Cocktail</h3>
+                    <p>An artisan creation blending premium spirits with fresh fruit infusions for a unique taste.</p>
+                    <div class="product-footer">
+                        <span class="price">24.00€</span>
+                    </div>
+                    <div class="quantity">
+                        <label>Qty</label>
+                        <input type="number" class="qty" value="1" min="1" max="100">
+                    </div>
+                    <label class="cart-btn">
+                        <input type="checkbox">
+                        <span class="add">Add to Cart</span>
+                        <span class="added">Added!</span>
+                    </label>
+                </div>
+            </article>
+            <article id="martini" class="product-card">
+                <img src="assets/images/martini copy.avif" alt="Classic Dry Martini">
+                <div class="card">
+                    <h3>Dry Martini</h3>
+                    <p>A timeless classic served chilled with a splash of vermouth and a zesty lemon peel.</p>
+                    <div class="product-footer">
+                        <span class="price">24.00€</span>
+                    </div>
+                    <div class="quantity">
+                        <label>Qty</label>
+                        <input type="number" class="qty" value="1" min="1" max="100">
+                    </div>
+                    <label class="cart-btn">
+                        <input type="checkbox">
+                        <span class="add">Add to Cart</span>
+                        <span class="added">Added!</span>
+                    </label>
+                </div>
+            </article>
+            <article id="hugo-spritz" class="product-card">
+                <img src="assets/images/drink1.avif" alt="Refreshing Hugo Spritz">
+                <div class="card">
+                    <h3>Hugo Spritz</h3>
+                    <p>Elderflower syrup, prosecco, and fresh mint for a light, floral, and incredibly refreshing drink.
+                    </p>
+                    <div class="product-footer">
+                        <span class="price">20.00€</span>
+                    </div>
+                    <div class="quantity">
+                        <label>Qty</label>
+                        <input type="number" class="qty" value="1" min="1" max="100">
+                    </div>
+                    <label class="cart-btn">
+                        <input type="checkbox">
+                        <span class="add">Add to Cart</span>
+                        <span class="added">Added!</span>
+                    </label>
+                </div>
+            </article>
+            <article id="cocktail-selection" class="product-card">
+                <img src="assets/images/cocktails.avif" alt="Selection of Premium Cocktails">
+                <div class="card">
+                    <h3>Selection of Cocktails</h3>
+                    <p>A curated flight of our best-selling cocktails, showcasing a range of classic and modern flavors.
+                    </p>
+                    <div class="product-footer">
+                        <span class="price">28.00€</span>
+                    </div>
+                    <div class="quantity">
+                        <label>Qty</label>
+                        <input type="number" class="qty" value="1" min="1" max="100">
+                    </div>
+                    <label class="cart-btn">
+                        <input type="checkbox">
+                        <span class="add">Add to Cart</span>
+                        <span class="added">Added!</span>
+                    </label>
+                </div>
+        </div>
+        <h2 id="desserts" class="text-center section-title">Dolci Gourmet</h2>
+        <div class="product-grid">
+            <article class="product-card">
+                <img src="assets/images/tiramisu.avif" alt="Tiramisu">
+                <div class="card">
+                    <h3>Tiramisu</h3>
+                    <p>Layers of espresso‑soaked savoiardi and creamy mascarpone, finished with cocoa.</p>
+                    <div class="product-footer">
+                        <span class="price">18.00€</span>
+                    </div>
+                    <div class="quantity">
+                        <label>Qty</label>
+                        <input type="number" class="qty" value="1" min="1" max="100">
+                    </div>
+                    <label class="cart-btn">
+                        <input type="checkbox">
+                        <span class="add">Add to Cart</span>
+                        <span class="added">Added!</span>
+                    </label>
+                </div>
+            </article>
+            <article class="product-card">
+                <img src="assets/images/affogato.avif" alt="Affogato">
+                <div class="card">
+                    <h3>Affogato</h3>
+                    <p>Vanilla gelato topped with a shot of hot, rich espresso.</p>
+                    <div class="product-footer">
+                        <span class="price">16.00€</span>
+                    </div>
+                    <div class="quantity">
+                        <label>Qty</label>
+                        <input type="number" class="qty" value="1" min="1" max="100">
+                    </div>
+                    <label class="cart-btn">
+                        <input type="checkbox">
+                        <span class="add">Add to Cart</span>
+                        <span class="added">Added!</span>
+                    </label>
+                </div>
+            </article>
+            <article class="product-card">
+                <img src="assets/images/dessert-1373821_1920.jpg" alt="Panna Cotta alla Fragola
+                ">
+                <div class="card">
+                    <h3>Panna Cotta alla Fragola</h3>
+                    <p>Silky vanilla cream topped with a fresh strawberry sauce for a light, refreshing finish</p>
+                    <div class="product-footer">
+                        <span class="price">17.00€</span>
+                    </div>
+                    <div class="quantity">
+                        <label>Qty</label>
+                        <input type="number" class="qty" value="1" min="1" max="100">
+                    </div>
+                    <label class="cart-btn">
+                        <input type="checkbox">
+                        <span class="add">Add to Cart</span>
+                        <span class="added">Added!</span>
+                    </label>
+                </div>
+            </article>
+            <article class="product-card">
+                <img src="assets/images/jamtart.avif" alt="Fruit Jam Tart">
+                <div class="card">
+                    <h3>Fruit Jam Tart</h3>
+                    <p>Crispy buttery pastry filled with rich, sweet fruit jam—a classic Italian "Crostata" comfort.</p>
+                    <div class="product-footer">
+                        <span class="price">16.00€</span>
+                    </div>
+                    <div class="quantity">
+                        <label>Qty</label>
+                        <input type="number" class="qty" value="1" min="1" max="100">
+                    </div>
+                    <label class="cart-btn">
+                        <input type="checkbox">
+                        <span class="add">Add to Cart</span>
+                        <span class="added">Added!</span>
+                    </label>
+                </div>
+            </article>
+            <article class="product-card">
+                <img src="assets/images/granita.avif" alt="Sicilian Lemon Granita">
+                <div class="card">
+                    <h3>Sicilian Granita</h3>
+                    <p>A refreshing, semi-frozen treat made with fresh strawberry and sugar, served in the traditional
+                        style.
+                    </p>
+                    <div class="product-footer">
+                        <span class="price">14.00€</span>
+                    </div>
+                    <div class="quantity">
+                        <label>Qty</label>
+                        <input type="number" class="qty" value="1" min="1" max="100">
+                    </div>
+                    <label class="cart-btn">
+                        <input type="checkbox">
+                        <span class="add">Add to Cart</span>
+                        <span class="added">Added!</span>
+                    </label>
+                </div>
+            </article>
+            <article class="product-card">
+                <img src="assets/images/panetone.avif" alt="Traditional Panettone">
+                <div class="card">
+                    <h3>Traditional Panettone</h3>
+                    <p>Soft, airy Italian sweet bread toasted and served with a dollop of fresh mascarpone cream.</p>
+                    <div class="product-footer">
+                        <span class="price">22.00€</span>
+                    </div>
+                    <div class="quantity">
+                        <label>Qty</label>
+                        <input type="number" class="qty" value="1" min="1" max="100">
+                    </div>
+                    <label class="cart-btn">
+                        <input type="checkbox">
+                        <span class="add">Add to Cart</span>
+                        <span class="added">Added!</span>
+                    </label>
+                </div>
+            </article>
+
+        </div>
+    </div>
+
+
+    <footer id="contact">
+        <div class="container_footer-content">
+            <div class="footer-section">
+                <h3>Al Dente</h3>
+                <p>456 Pasta Str.</p>Rome,Italy 00100</p>
+                <br>
+                <p>Tel: +39 09 1234 5678</p>`
+                <p>Email:info@aldente.com</p>
+            </div>
+            <div class="footer-section">
+                <h3>Opening Hours</h3>
+                <p>Monday - Friday: 9:00 AM - 6:00 PM</p>
+                <p>Saturday - Sunday: 10:00 AM - 4:00 PM</p>
+            </div>
+            <div class="footer-section">
+                <h3>Navigation</h3>
+                <a href="index.html">Home</a>
+                <a href="shop.html">Menu</a>
+                <a href="about.html">About Us</a>
+                <a href="cart.html">Cart</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 Al Dente. All rights reserved</p>
+        </div>
+    </footer>
+
+
+</body>
+
+</html>

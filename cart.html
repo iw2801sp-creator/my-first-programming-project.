@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Al Dente</a>
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+            <label for="nav-toggle" class="nav-toggle-label">
+                <span></span>
+            </label>
+            <nav class="navbar">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Menu</a>
+                <a href="about.html">About Us</a>
+                <a href="cart.html">Cart</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="section-padding container">
+        <h1 class="text-center">Your Cart</h1>
+
+        <div class="cart-container">
+            <div class="cart-items">
+                <div class="cart-item">
+                    <img src="assets/images/spaghetti-bolognese.jpg" alt="Spaghetti Bolognese">
+                    <div class="item-details">
+                        <h3>Spaghetti Bolognese</h3>
+                        <p>18.99€</p>
+                    </div>
+                    <input type="number" class="qty" value="1" min="1">
+                    <p class="item-total"><strong>18.99€</strong></p>
+                    <button class="remove-btn">&times;</button>
+                </div>
+
+                <div class="cart-item">
+                    <img src="assets/images/penne arrabiata.jpg" alt="Penne Arrabbiata">
+                    <div class="item-details">
+                        <h3>Penne Arrabbiata</h3>
+                        <p>15.99€</p>
+                    </div>
+                    <input type="number" class="qty" value="1" min="1">
+                    <p class="item-total"><strong>15.99€</strong></p>
+                    <button class="remove-btn">&times;</button>
+                </div>
+            </div>
+
+
+            <div class="cart-summary">
+                <h3>Order Summary</h3>
+                <br>
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span>34.98€</span>
+                </div>
+                <div class="summary-row">
+                    <span>Shipping</span>
+                    <span>5.00€</span>
+                </div>
+                <div class="summary-row total">
+                    <span>Total</span>
+                    <span>39.98€</span>
+                </div>
+                <a href="#" class="btn checkout-btn">Proceed to Checkout</a>
+                <a href="shop.html" class="btn btn-outline checkout-btn">Continue Shopping</a>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="container footer-content">
+            <div class="footer-section">
+                <h3>Al Dente</h3>
+                <p>456 Pasta Str.<br>Rome, Italy 00100</p>
+                <br>
+                <p>Tel: +39 09 1234 5678</p>
+                <p>Email: info@aldente.com</p>
+            </div>
+            <div class="footer-section">
+                <h3>Opening Hours</h3>
+                <p>Monday - Friday: 9:00 AM - 6:00 PM</p>
+                <p>Saturday - Sunday: 10:00 AM - 4:00 PM</p>
+            </div>
+            <div class="footer-section">
+                <h3>Navigation</h3>
+                <a href="index.html">Home</a>
+                <a href="shop.html">Menu</a>
+                <a href="about.html">About Us</a>
+                <a href="cart.html">Cart</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 Al Dente. All rights reserved</p>
+        </div>
+    </footer>
+</body>
+
+</html>
