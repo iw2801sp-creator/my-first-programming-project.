@@ -37,9 +37,10 @@ Since this is a static website, you don't need to install any dependencies or ru
 - `shop.html`: The full menu of dishes with shopping functionality.
 - `about.html`: The restaurant's story and values.
 - `cart.html`: The shopping cart page.
+- `code_explanation.md`: A detailed line-by-line explanation of the project's code.
 - `css/`: Directory containing stylesheets.
   - `reset.css`: Resets browser defaults.
-  - `style.css`: Main application styles (~530 lines of custom CSS).
+  - `style.css`: Main application styles (~600 lines of custom CSS).
 - `assets/images/`: Contains all the delicious pasta images.
 
 ## 📝 Credits
@@ -49,3 +50,4 @@ Images courtesy of various placeholder sources or assets provided.
 
 ---
 *Enjoy your pasta! Buon Appetito!*
+
